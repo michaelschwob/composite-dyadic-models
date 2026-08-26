@@ -1,5 +1,5 @@
 # composite-dyadic-models
-Julia and R Code for Schwob, Hooten, Narasimhan, "Composite Dyadic Models for Spatio-Temporal Data," _Biometrics_, 2024.
+Julia and R Code for Schwob, Hooten, Narasimhan (2024) "Composite Dyadic Models for Spatio-Temporal Data," _Biometrics_.
 
 ## aDNA
 Contains the code used to analyze the Bronze Age Europe human genomes.
